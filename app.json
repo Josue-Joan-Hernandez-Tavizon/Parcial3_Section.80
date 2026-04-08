@@ -1,10 +1,10 @@
 {
   "expo": {
-    "name": "Section.80",
-    "slug": "Section.80",
+    "name": "Section80",
+    "slug": "Section80",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "icon": "./assets/logo.png",
     "userInterfaceStyle": "light",
     "splash": {
       "image": "./assets/splash-icon.png",
@@ -20,10 +20,16 @@
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
-      }
+      },
+      "package": "com.hernandez.tavizon.joan.Section80"
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "b8b62bf4-fb0d-4095-88cb-a8b0f5609fc1"
+      }
     }
   }
 }
